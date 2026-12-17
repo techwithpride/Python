@@ -1,0 +1,5 @@
+print("hi")
+print(10)
+print(3.24)
+print("True")
+print("wrong")
