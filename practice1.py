@@ -1,3 +1,5 @@
+#practice Day-01
+
 '''print('hi') //hi
 print(type(10)) //int
 print(type(3.24)) //float
