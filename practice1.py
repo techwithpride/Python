@@ -1,3 +1,5 @@
+#practice Day-01
+
 '''print('hi') //hi
 print(type(10)) //int
 print(type(3.24)) //float
@@ -33,7 +35,7 @@ print(a+b) // 6'''
 
 r=int(input("Enter the radius: "))//2
 area=(22/7)*r**2
-print("Area of circle is:{:.2f} ".format(area)) '''12.57'''
+print("Area of circle is:{:.2f} ".format(area)) //12.57
 
-'''m='Meezan'
+'''m="Meezan"
 print(len(m))//6'''
